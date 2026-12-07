@@ -14,11 +14,11 @@ git:
     email:
         url: https://github.com/getgrav/grav-plugin-email
         path: user/plugins/email
-        branch: master
+        branch: main
     error:
         url: https://github.com/getgrav/grav-plugin-error
         path: user/plugins/error
-        branch: master
+        branch: main
     external_links:
         url: https://github.com/hibbitts-design/grav-plugin-external-links
         path: user/plugins/external_links
@@ -26,11 +26,11 @@ git:
     flex-objects:
         url: https://github.com/trilbymedia/grav-plugin-flex-objects
         path: user/plugins/flex-objects
-        branch: master
+        branch: main
     form:
         url: https://github.com/getgrav/grav-plugin-form
         path: user/plugins/form
-        branch: master
+        branch: main
     github-markdown-alerts:
         url: https://github.com/trilbymedia/grav-plugin-github-markdown-alerts
         path: user/plugins/github-markdown-alerts
@@ -38,7 +38,7 @@ git:
     git-sync:
         url: https://github.com/trilbymedia/grav-plugin-git-sync
         path: user/plugins/git-sync
-        branch: master
+        branch: main
     helios-open-reader:
         url: https://github.com/hibbitts-design/grav-plugin-helios-open-reader
         path: user/plugins/helios-open-reader
@@ -50,11 +50,11 @@ git:
     license-manager:
         url: https://github.com/getgrav/grav-plugin-license-manager
         path: user/plugins/license-manager
-        branch: master
+        branch: main
     login:
         url: https://github.com/getgrav/grav-plugin-login
         path: user/plugins/login
-        branch: master
+        branch: main
     mermaid:
         url: https://github.com/hibbitts-design/grav-plugin-mermaid
         path: user/plugins/mermaid
@@ -62,31 +62,31 @@ git:
     page-inject:
         url: https://github.com/getgrav/grav-plugin-page-inject
         path: user/plugins/page-inject
-        branch: master
+        branch: main
     page-toc:
         url: https://github.com/trilbymedia/grav-plugin-page-toc
         path: user/plugins/page-toc
-        branch: master
+        branch: main
     problems:
         url: https://github.com/getgrav/grav-plugin-problems
         path: user/plugins/problems
-        branch: master
+        branch: main
     shortcode-core:
         url: https://github.com/getgrav/grav-plugin-shortcode-core
         path: user/plugins/shortcode-core
-        branch: master
+        branch: main
     simplesearch:
         url: https://github.com/getgrav/grav-plugin-simplesearch
         path: user/plugins/simplesearch
-        branch: master
+        branch: main
     sitemap:
         url: https://github.com/getgrav/grav-plugin-sitemap
         path: user/plugins/sitemap
-        branch: master
+        branch: main
     youtube:
         url: https://github.com/getgrav/grav-plugin-youtube
         path: user/plugins/youtube
-        branch: master
+        branch: main
     copy-as-markdown-button:
         url: https://github.com/tucho235/grav-plugin-copy-as-markdown-button
         path: user/plugins/copy-as-markdown-button
