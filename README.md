@@ -516,7 +516,6 @@ The following settings are available in the Admin panel under **Plugins → Heli
 | Plain Text Version Link Label | `Full text (llms-full.txt)` | Label for the plain text version footer link (the whole publication) |
 | Plain Text Version Link Icon | `tabler/book.svg` | Tabler icon path shown before the plain text version link label. Leave empty for no icon |
 
-> **Note:** To apply the Helios-inspired Admin Panel 1.7 colour scheme (zinc nav, accessible blue links, muted purple accents), go to **Admin → Customization → Presets**, select **Helios**, and click **Save**.
 ### Templates
 - **reader-list** – Readers home template displaying a card grid of all publications (multi-publication mode)
 - **section-list** – Reader home for single-publication mode and publication home in multi-publication mode; displays the reader header, resume reading strip, and section card grid
