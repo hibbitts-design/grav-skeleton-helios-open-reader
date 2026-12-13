@@ -6,7 +6,7 @@
 
 <p><em>An open home for one publication or many – with a table of contents beside every page, all in portable Markdown files you control.</em></p>
 
-[![Grav Discord Chat](https://img.shields.io/discord/501836936584101899.svg?logo=discord&colorB=728ADA&label=Grav%20Discord%20Chat)](https://chat.getgrav.org) [![Latest Release](https://img.shields.io/github/v/release/hibbitts-design/grav-skeleton-helios-open-reader?style=flat-square&label=Release)](https://github.com/hibbitts-design/grav-skeleton-helios-open-reader/releases/latest) [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://github.com/hibbitts-design/grav-skeleton-helios-open-reader/blob/master/LICENSE) [![PHP](https://img.shields.io/badge/PHP-%3E%3D8.0-8892BF?style=flat-square&logo=php&logoColor=white)](https://learn.getgrav.org/17/basics/requirements)
+[![Grav Discord Chat](https://img.shields.io/discord/501836936584101899.svg?logo=discord&colorB=728ADA&label=Grav%20Discord%20Chat)](https://chat.getgrav.org) [![Latest Release](https://img.shields.io/github/v/release/hibbitts-design/grav-skeleton-helios-open-reader?style=flat-square&label=Release)](https://github.com/hibbitts-design/grav-skeleton-helios-open-reader/releases/latest) [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://github.com/hibbitts-design/grav-skeleton-helios-open-reader/blob/master/LICENSE) [![PHP](https://img.shields.io/badge/PHP-%3E%3D8.3-8892BF?style=flat-square&logo=php&logoColor=white)](https://learn.getgrav.org/2/basics/requirements)
 
 <p>A free, open-source skeleton that transforms the <a href="https://getgrav.org/premium/helios">Grav Premium Helios theme</a> into a web-first open textbook and reader platform, built on <a href="https://getgrav.org">Grav CMS</a> with Markdown file-based content, a built-in Admin panel, and no database required. Purchasing the Helios theme also directly supports Grav's open-source development.</p>
 
@@ -162,7 +162,7 @@ Helios Open Reader is best suited for authors and educators comfortable with web
 The skeleton is a **complete package** – Grav CMS, the Helios Open Reader plugin, and demo content are all included; the [Grav Premium Helios theme](https://getgrav.org/premium/helios) requires a separate license. The home page is a readers list with two demo publications.
 
 ### Pre-flight Checklist
-1. Confirm your web server meets [Grav's requirements](https://learn.getgrav.org/17/basics/requirements) (PHP 8.0 or higher)
+1. Confirm your web server meets [Grav 2's requirements](https://learn.getgrav.org/2/basics/requirements) (PHP 8.3 or higher)
 2. Have your web server login credentials ready (username and password)
 
 ### Installation Steps
@@ -589,8 +589,8 @@ All callouts accept an optional `title="..."` parameter and support Markdown con
 
 ## Requirements
 
-- PHP >= 8.0
-- Grav CMS >= 1.7.0
+- PHP >= 8.3
+- Grav CMS 2
 - [Grav Premium Helios Theme](https://getgrav.org/premium/helios) – one license per site ([Standard or Team](https://getgrav.org/premium/license))
 
 ## Bring Your Pressbooks Content With You

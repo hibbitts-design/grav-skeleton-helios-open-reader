@@ -112,7 +112,7 @@ Append `?embedded=true` to any page URL to display only the page content – no 
 The skeleton is a **complete package** – Grav CMS, the Helios Open Reader plugin, and demo content are all included; the [Grav Premium Helios theme](https://getgrav.org/premium/helios) requires a separate license. The home page is a readers list with two demo publications.
 
 ### Pre-flight Checklist
-1. Confirm your web server meets [Grav's requirements](https://learn.getgrav.org/17/basics/requirements) (PHP 8.0 or higher)
+1. Confirm your web server meets [Grav 2's requirements](https://learn.getgrav.org/2/basics/requirements) (PHP 8.3 or higher)
 2. Have your web server login credentials ready (username and password)
 
 ### Installation Steps
@@ -521,8 +521,8 @@ The following settings are available in the Admin panel under **Plugins → Heli
 > **Note:** The Helios-inspired Admin Panel 1.7 colour scheme (zinc nav, accessible blue links, muted purple accents) is pre-configured in this skeleton.
 ## Requirements
 
-- PHP >= 8.0
-- Grav CMS >= 1.7.0
+- PHP >= 8.3
+- Grav CMS 2
 - [Grav Premium Helios Theme](https://getgrav.org/premium/helios) – one license per site ([Standard or Team](https://getgrav.org/premium/license))
 
 ## Bring Your Pressbooks Content With You

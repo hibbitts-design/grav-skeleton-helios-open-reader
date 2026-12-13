@@ -4,8 +4,8 @@ title: 'Requirements'
 
 ## Software Requirements
 
-- PHP >= 8.0
-- Grav CMS >= 1.7.0 (included in the skeleton package)
+- PHP >= 8.3
+- Grav CMS 2 (included in the skeleton package)
 - [Grav Premium Helios Theme](https://getgrav.org/premium/helios) – one license per site ([Standard or Team](https://getgrav.org/premium/license))
 
 > [!NOTE]
@@ -19,6 +19,6 @@ A commercial theme for Grav CMS that provides the reader layout, sidebar navigat
 
 Before starting the installation, confirm the following:
 
-1. Your web server meets [Grav's requirements](https://learn.getgrav.org/17/basics/requirements) (PHP 8.0 or higher)
+1. Your web server meets [Grav 2's requirements](https://learn.getgrav.org/2/basics/requirements) (PHP 8.3 or higher)
 2. You have your web server login credentials ready (username and password)
 3. You have purchased (or are ready to purchase) a Grav Premium Helios theme license
